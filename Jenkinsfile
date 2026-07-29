@@ -12,13 +12,13 @@ pipeline {
 
         stage('Compile') {
             steps {
-                bat 'javac Addition.java'
+                bat 'javac Addnum.java'
             }
         }
 
         stage('Execute') {
             steps {
-                bat 'java Addition'
+                bat 'java Addnum'
             }
         }
     }
