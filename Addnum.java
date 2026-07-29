@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class SumOfTwoNumbers {
+public class Addnum {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
